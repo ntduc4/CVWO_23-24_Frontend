@@ -8,7 +8,7 @@ The backend is based on free tier hence it will not have any data, and data won'
 
 The first user is always an admin and can create and delete new categories. You need categories to create a post
 
-Checkout my [Backend repo](https://github.com/ThienDuc3112/CVWO_23-24_Backend)
+Checkout my [Backend repo](https://github.com/ntduc4/CVWO_23-24_Backend)
 
 ## How to use: 
 
